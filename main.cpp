@@ -6,5 +6,5 @@ int main()
 	std::cout << 48 << std::endl;
 
 	return EXIT_SUCCESS;
-
 }
+
